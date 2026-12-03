@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Communication-Project/static/css/main.633d1eac.css",
+    "main.js": "/Communication-Project/static/js/main.df9946af.js",
+    "index.html": "/Communication-Project/index.html",
+    "main.633d1eac.css.map": "/Communication-Project/static/css/main.633d1eac.css.map",
+    "main.df9946af.js.map": "/Communication-Project/static/js/main.df9946af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.633d1eac.css",
+    "static/js/main.df9946af.js"
+  ]
+}
